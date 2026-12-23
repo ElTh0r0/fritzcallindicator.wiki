@@ -1,11 +1,14 @@
 ## General settings
-![General](https://github.com/user-attachments/assets/e94d2d13-ee9e-4155-ae7c-c980df2a477f)
+![General](https://github.com/user-attachments/assets/3d61accb-3997-4a83-a1c9-a24997555416)
 * Start with system: En-/disable autostart FritzCallIndicator with the system
 * Country code: Your telephone country code
+* **Since v0.11.0:** Area code: Your area code (needed for resolving numbers of outgoing calls in your home town)
 * Own phone numbers: If you have multiple phone numbers, you can register them alongside a description. This description is displayed in the pop-up call notification, helping you to identify which phone line the call arrived on.
 * Call history:
   * Max. number of calls: Define how many calls shall be shown in the call history
   * Show max. last X days: Define how far back in time the call history should go
+  * **Since v0.11.0:** En-/disable if outgoing calls shall be shown in the call history
+  * **Since v0.11.0:** En-/disable if rejected calls shall be shown in the call history
 * Notification sound: En-/disable call notification sound. Add a *.wav/*.mp3/*.ogg/*.oga sound file.
 * Popup timeout (sec): Define how long the call popup notification shall be shown
 
